@@ -1,38 +1,33 @@
-# HealthGuard – Health Risk Predictor
+# 🏥 HealthGuard – Health Risk Prediction System
 
-HealthGuard is a Machine Learning–powered web application that predicts health risk levels 
-(Low, Medium, High) based on biometric and lifestyle inputs such as Age, BMI, Blood Pressure, 
-Glucose, and Stress level.
+HealthGuard is a machine learning–powered web application that predicts health risk levels (Low, Medium, High) based on user health parameters.
+
+---
 
 ## 🚀 Features
-- Machine Learning model (Random Forest)
-- Flask-based web interface
-- Real-time risk prediction
-- Clean & responsive UI
-- Easy deployment (Render, Replit, HuggingFace)
+- ML-based health risk prediction
+- Flask web interface
+- REST API support
+- Clean modular architecture
+- Deployment ready with Docker
 
 ---
 
 ## 🧠 Tech Stack
 - Python
 - Flask
+- Scikit-learn
 - Pandas, NumPy
-- scikit-learn
-- HTML/CSS
+- HTML, CSS
 
 ---
 
-## 🌍 Deployment
-This project can be deployed on:
-- **Render (Recommended)**
-- Replit
-- HuggingFace Spaces
-- Railway
-- Local Server
+## 📊 Input Parameters
+- Age
+- BMI
+- Blood Pressure
+- Cholesterol
+- Glucose Level
 
 ---
-
-## 📧 Author
-Vashika Tyagi  
-HealthGuard Project
 
